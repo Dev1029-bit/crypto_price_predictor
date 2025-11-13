@@ -1,0 +1,25 @@
+# Core Django and REST API
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+
+# ML and Data Science
+numpy
+pandas
+scikit-learn
+tensorflow==2.19.0
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Other useful packages
+Pillow
+
+# For Asynchronous Task Queue
+celery
+redis
+django-celery-beat
+django-celery-results
